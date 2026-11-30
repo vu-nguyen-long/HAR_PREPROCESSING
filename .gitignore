@@ -32,7 +32,6 @@ backup_dataset/
 # Intermediate datasets
 dataset_candidates/
 dataset_raw/
-dataset/
 
 # Handover and backup
 HAR_CNN_HANDOVER.zip
@@ -40,3 +39,7 @@ backup_dataset/
 # Previous handover and backup copies
 HAR_CNN_EXTRA_SCRIPTS_BACKUP/
 HAR_CNN_HANDOVER/
+
+# Final handover copies
+HAR_CNN_HANDOVER_FINAL/
+HAR_CNN_HANDOVER_FINAL.zip
